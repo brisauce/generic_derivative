@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/build",
+  "command": "/usr/bin/cc  -I/home/brisauce/Documents/programming/beginner_stuff/generic_derivative -g -Werror -o CMakeFiles/generic_derivative.dir/main.c.o -c /home/brisauce/Documents/programming/beginner_stuff/generic_derivative/main.c",
+  "file": "/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/main.c"
+},
+{
+  "directory": "/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/build",
+  "command": "/usr/bin/cc  -I/home/brisauce/Documents/programming/beginner_stuff/generic_derivative -g -Werror -o CMakeFiles/generic_derivative.dir/CLI.c.o -c /home/brisauce/Documents/programming/beginner_stuff/generic_derivative/CLI.c",
+  "file": "/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/CLI.c"
+},
+{
+  "directory": "/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/build",
+  "command": "/usr/bin/cc  -I/home/brisauce/Documents/programming/beginner_stuff/generic_derivative -g -Werror -o CMakeFiles/generic_derivative.dir/complex_deriv.c.o -c /home/brisauce/Documents/programming/beginner_stuff/generic_derivative/complex_deriv.c",
+  "file": "/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/complex_deriv.c"
+}
+]

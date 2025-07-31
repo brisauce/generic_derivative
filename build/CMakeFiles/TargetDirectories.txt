@@ -1,0 +1,3 @@
+/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/build/CMakeFiles/generic_derivative.dir
+/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/build/CMakeFiles/edit_cache.dir
+/home/brisauce/Documents/programming/beginner_stuff/generic_derivative/build/CMakeFiles/rebuild_cache.dir

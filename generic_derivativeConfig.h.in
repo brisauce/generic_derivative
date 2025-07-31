@@ -1,0 +1,8 @@
+#ifndef GENERIC_DERIVATIVECONFIG_H
+#define GENERIC_DERIVATIVECONFIG_H
+#define generic_derivative_VERSION_MAJOR ${generic_derivative_VERSION_MAJOR}
+#define generic_derivative_VERSION_MINOR ${generic_derivative_VERSION_MINOR}
+#define generic_derivative_VERSION_PATCH ${generic_derivative_VERSION_PATCH}
+
+
+#endif
