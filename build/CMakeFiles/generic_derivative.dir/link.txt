@@ -1,1 +1,0 @@
-/usr/bin/cc -g CMakeFiles/generic_derivative.dir/main.c.o CMakeFiles/generic_derivative.dir/CLI.c.o CMakeFiles/generic_derivative.dir/complex_deriv.c.o -o generic_derivative  -lm 
